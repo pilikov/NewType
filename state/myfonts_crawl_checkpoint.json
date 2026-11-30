@@ -3,20 +3,20 @@
   "status": "capped",
   "signature": {
     "page_size": 100,
-    "start_date": "2026-11-16",
-    "end_date": "2026-11-29",
+    "start_date": "2026-11-29",
+    "end_date": "2026-11-30",
     "target_debut_date": null,
     "enable_debut_enrichment": true,
     "enable_tech_specs_script_enrichment": true,
     "language_script_signal_mode": "strong"
   },
-  "started_at": "2026-11-29T16:45:01.196024Z",
-  "last_page": 250,
-  "next_page": 251,
-  "max_pages": 250,
-  "releases_count": 7741,
-  "oldest_in_page": "2026-11-04",
+  "started_at": "2026-11-30T18:57:39.114051Z",
+  "last_page": 25,
+  "next_page": 26,
+  "max_pages": 25,
+  "releases_count": 217,
+  "oldest_in_page": "2026-11-26",
   "stop_reason": "max_pages",
-  "updated_at": "2026-11-29T20:03:33.838329Z",
-  "completed_at": "2026-11-29T20:03:33.838331Z"
+  "updated_at": "2026-11-30T19:06:03.781949Z",
+  "completed_at": "2026-11-30T19:06:03.781951Z"
 }

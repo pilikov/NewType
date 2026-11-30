@@ -1,0 +1,78 @@
+{
+  "context": {
+    "run_id": "6066e0229aca",
+    "started_at": "2026-11-30T18:57:38.814274+00:00",
+    "source_filter": [],
+    "timeout_seconds": 20
+  },
+  "summary": {
+    "run_id": "6066e0229aca",
+    "started_at": "2026-11-30T18:57:38.814274+00:00",
+    "finished_at": "2026-11-30T19:18:24.112654Z",
+    "sources": [
+      {
+        "source_id": "myfonts",
+        "status": "success",
+        "total_releases": 16015,
+        "new_releases": 17,
+        "duration_seconds": 1137.901,
+        "output_dir": "/home/runner/work/NewType/NewType/data/myfonts/2026-11-30",
+        "error": null
+      },
+      {
+        "source_id": "type_today",
+        "status": "success",
+        "total_releases": 0,
+        "new_releases": 0,
+        "duration_seconds": 2.688,
+        "output_dir": "/home/runner/work/NewType/NewType/data/type_today/2026-11-30",
+        "error": null
+      },
+      {
+        "source_id": "futurefonts",
+        "status": "success",
+        "total_releases": 1,
+        "new_releases": 1,
+        "duration_seconds": 2.537,
+        "output_dir": "/home/runner/work/NewType/NewType/data/futurefonts/2026-11-30",
+        "error": null
+      },
+      {
+        "source_id": "typenetwork",
+        "status": "success",
+        "total_releases": 0,
+        "new_releases": 0,
+        "duration_seconds": 5.237,
+        "output_dir": "/home/runner/work/NewType/NewType/data/typenetwork/2026-11-30",
+        "error": null
+      },
+      {
+        "source_id": "contemporarytype",
+        "status": "success",
+        "total_releases": 69,
+        "new_releases": 0,
+        "duration_seconds": 3.551,
+        "output_dir": "/home/runner/work/NewType/NewType/data/contemporarytype/2026-11-30",
+        "error": null
+      },
+      {
+        "source_id": "fontstand",
+        "status": "success",
+        "total_releases": 0,
+        "new_releases": 0,
+        "duration_seconds": 28.016,
+        "output_dir": "/home/runner/work/NewType/NewType/data/fontstand/2026-11-30",
+        "error": null
+      },
+      {
+        "source_id": "ilt",
+        "status": "success",
+        "total_releases": 1624,
+        "new_releases": 0,
+        "duration_seconds": 15.169,
+        "output_dir": "/home/runner/work/NewType/NewType/data/ilt/2026-11-30",
+        "error": null
+      }
+    ]
+  }
+}
