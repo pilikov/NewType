@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:14:16.369542Z",
+  "generated_at": "2026-12-04T14:59:41.603331Z",
   "sources": {
     "contemporarytype": {
       "source_id": "contemporarytype",
@@ -207,7 +207,7 @@
       },
       "has_data": true,
       "min_date": "2026-04-15",
-      "max_date": "2026-12-02",
+      "max_date": "2026-12-04",
       "weeks": [
         {
           "week_start": "2026-04-13",
@@ -3337,7 +3337,7 @@
       },
       "has_data": true,
       "min_date": "2026-03-30",
-      "max_date": "2026-12-02",
+      "max_date": "2026-12-03",
       "weeks": [
         {
           "week_start": "2026-03-30",

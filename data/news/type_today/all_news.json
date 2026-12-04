@@ -796,5 +796,19 @@
       "post_date": "2026-11-19"
     },
     "news_id": "3cdbdacce805b507"
+  },
+  {
+    "source_id": "type_today",
+    "source_name": "type.today",
+    "title": "type.today digest: November 2026",
+    "url": "https://type.today/en/journal/nov26",
+    "published_at": "2026-12-03",
+    "image_url": "https://cdn-gc.type.today/storage/post/1/3/1331/preview_420_preview_image_en-7Aw8QXQsp2bzq5_wVvkY008hGSsbd8vTsQ.png",
+    "discovered_at": "2026-12-04T14:59:44.344937+00:00",
+    "raw": {
+      "slug": "nov26",
+      "post_date": "2026-12-03"
+    },
+    "news_id": "2220a08a7d3258eb"
   }
 ]
