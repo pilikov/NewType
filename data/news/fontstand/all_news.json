@@ -460,5 +460,27 @@
     "discovered_at": "2026-10-22T21:08:07.103327+00:00",
     "raw": {},
     "news_id": "72b0ea5c229c21cf"
+  },
+  {
+    "source_id": "fontstand",
+    "source_name": "Fontstand",
+    "title": "XYZ Type: Collaborating Their Way to a Solution",
+    "url": "https://fontstand.com/news/foundry-profiles/xyz-type",
+    "published_at": null,
+    "image_url": null,
+    "discovered_at": "2026-12-05T15:48:05.870307+00:00",
+    "raw": {},
+    "news_id": "19ec90f78f045141"
+  },
+  {
+    "source_id": "fontstand",
+    "source_name": "Fontstand",
+    "title": "Robin Mientjes",
+    "url": "https://fontstand.com/news/authors/30",
+    "published_at": null,
+    "image_url": null,
+    "discovered_at": "2026-12-05T15:48:05.870473+00:00",
+    "raw": {},
+    "news_id": "f6e4c80e55133ecd"
   }
 ]
