@@ -1,0 +1,36 @@
+[
+  {
+    "source_id": "futurefonts",
+    "source_name": "Future Fonts",
+    "source_url": "https://www.futurefonts.com/linda-hintz/tegn?v=0.4",
+    "name": "Tegn",
+    "styles": [],
+    "authors": [
+      "Linda Hintz"
+    ],
+    "scripts": [
+      "extended-latin"
+    ],
+    "script_status": "ok",
+    "release_date": "2026-12-02",
+    "image_url": "https://incremental-production.s3.amazonaws.com/uploads/foundry/header_image/228/medium_Header_FuFo_1500x180.png",
+    "woff_url": null,
+    "specimen_pdf_url": "https://incremental-production.s3.us-west-2.amazonaws.com/uploads/typeface_version/specimen/11508/Specimen_Tegn_V0.4.pdf",
+    "discovered_at": "2026-12-03T07:12:19.650612+00:00",
+    "raw": {
+      "release_identity": "futurefonts-activity:24872",
+      "activity_id": 24872,
+      "activity_key": "typeface_version.new_version",
+      "activity_type": "new_version",
+      "activity_type_label": "New Version",
+      "release_kind": "new_version",
+      "is_new_version": true,
+      "version": "0.4",
+      "trackable_type": "TypefaceVersion",
+      "trackable_id": 11508,
+      "resolved_typeface_id": 412,
+      "typeface_language": "extended-latin"
+    },
+    "release_id": "80b88bf64a6082a1"
+  }
+]
