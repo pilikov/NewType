@@ -1,0 +1,155 @@
+[
+  {
+    "source_id": "myfonts",
+    "source_name": "MyFonts",
+    "source_url": "https://www.myfonts.com/collections/haboro-flare-font-insigne/",
+    "name": "Haboro Flare",
+    "styles": [],
+    "authors": [
+      "insigne"
+    ],
+    "scripts": [],
+    "script_status": "unknown",
+    "release_date": "2026-12-06",
+    "image_url": "https://cdn.myfonts.net/cdn-cgi/image/width=417,height=208,fit=contain,format=auto/images/pim/10316/FPY6locIDX11z2KRRfbP8s3j_dc6e3e25bacd2b4783552ee043130db0.png",
+    "woff_url": null,
+    "specimen_pdf_url": null,
+    "discovered_at": "2026-12-06T15:31:16.908222+00:00",
+    "raw": {
+      "id": 15498465804458,
+      "handle": "haboro-flare-complete-family-package-1285914",
+      "tags": [
+        "friendly",
+        "legible",
+        "pim:designerId:1356",
+        "pim:familyId:141368",
+        "pim:foundryId:3260",
+        "pim:skuId:1285914"
+      ],
+      "updated_at": "2026-12-06T10:31:06-05:00",
+      "product_url": "https://www.myfonts.com/products/haboro-flare-complete-family-package-1285914",
+      "collection_url": "https://www.myfonts.com/collections/haboro-flare-font-insigne/",
+      "is_package_product": true,
+      "product_title": "Haboro Flare Complete Family",
+      "collection_name": "Haboro Flare",
+      "myfonts_debut_date": "2026-12-06",
+      "tech_specs_scripts": [],
+      "tech_specs_supported_languages": [],
+      "is_package_without_metadata": false
+    },
+    "release_id": "bc9ed45e7d2cea39"
+  },
+  {
+    "source_id": "myfonts",
+    "source_name": "MyFonts",
+    "source_url": "https://www.myfonts.com/collections/grandious-font-arliyan-creative/",
+    "name": "Grandious",
+    "styles": [],
+    "authors": [
+      "Arliyan Creative"
+    ],
+    "scripts": [],
+    "script_status": "unknown",
+    "release_date": "2026-12-06",
+    "image_url": "https://cdn.myfonts.net/cdn-cgi/image/width=417,height=208,fit=contain,format=auto/images/pim/10318/gDCzP56vYW9ZbxvZjf2oAsDA_f07f68f8e52144cfcceb516650277c0b.png",
+    "woff_url": null,
+    "specimen_pdf_url": null,
+    "discovered_at": "2026-12-06T15:31:26.179326+00:00",
+    "raw": {
+      "id": 15498461380778,
+      "handle": "grandious-regular-grandious-1293142",
+      "tags": [
+        "allcaps",
+        "classy",
+        "decorative",
+        "elegant",
+        "pim:designerId:8344",
+        "pim:familyId:141565",
+        "pim:foundryId:5990",
+        "pim:skuId:1293142",
+        "serene"
+      ],
+      "updated_at": "2026-12-06T10:31:06-05:00",
+      "product_url": "https://www.myfonts.com/products/grandious-regular-grandious-1293142",
+      "collection_url": "https://www.myfonts.com/collections/grandious-font-arliyan-creative/",
+      "is_package_product": false,
+      "product_title": "Grandious",
+      "collection_name": "Grandious",
+      "myfonts_debut_date": "2026-12-06",
+      "tech_specs_scripts": [],
+      "tech_specs_supported_languages": [],
+      "is_package_without_metadata": false
+    },
+    "release_id": "11ef61638a014d76"
+  },
+  {
+    "source_id": "myfonts",
+    "source_name": "MyFonts",
+    "source_url": "https://www.myfonts.com/products/kolvexoomla-package-1293601",
+    "name": "Kolvexoomla",
+    "styles": [],
+    "authors": [
+      "Hark Type Foundry"
+    ],
+    "scripts": [],
+    "script_status": "unknown_package_no_metadata",
+    "release_date": "2026-12-05",
+    "image_url": null,
+    "woff_url": null,
+    "specimen_pdf_url": null,
+    "discovered_at": "2026-12-06T15:31:33.672806+00:00",
+    "raw": {
+      "id": 15497652076714,
+      "handle": "kolvexoomla-package-1293601",
+      "tags": [
+        "bundle:withImages"
+      ],
+      "updated_at": "2026-12-06T10:31:26-05:00",
+      "product_url": "https://www.myfonts.com/products/kolvexoomla-package-1293601",
+      "collection_url": null,
+      "is_package_product": true,
+      "product_title": "Kolvexoomla",
+      "collection_name": null,
+      "myfonts_debut_date": null,
+      "tech_specs_scripts": [],
+      "tech_specs_supported_languages": [],
+      "is_package_without_metadata": true
+    },
+    "release_id": "bb943c23750f39e6"
+  },
+  {
+    "source_id": "myfonts",
+    "source_name": "MyFonts",
+    "source_url": "https://www.myfonts.com/products/contemporary-duo-package-1293524",
+    "name": "Contemporary Duo",
+    "styles": [],
+    "authors": [
+      "Fontop"
+    ],
+    "scripts": [],
+    "script_status": "unknown_package_no_metadata",
+    "release_date": "2026-12-05",
+    "image_url": null,
+    "woff_url": null,
+    "specimen_pdf_url": null,
+    "discovered_at": "2026-12-06T15:31:42.496344+00:00",
+    "raw": {
+      "id": 15496693448874,
+      "handle": "contemporary-duo-package-1293524",
+      "tags": [
+        "bundle:withImages"
+      ],
+      "updated_at": "2026-12-06T10:31:40-05:00",
+      "product_url": "https://www.myfonts.com/products/contemporary-duo-package-1293524",
+      "collection_url": null,
+      "is_package_product": true,
+      "product_title": "Contemporary Duo",
+      "collection_name": null,
+      "myfonts_debut_date": null,
+      "tech_specs_scripts": [],
+      "tech_specs_supported_languages": [],
+      "is_package_without_metadata": true
+    },
+    "release_id": "3f1e85eb8529c282"
+  }
+]
