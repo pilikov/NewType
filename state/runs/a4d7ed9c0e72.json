@@ -1,0 +1,26 @@
+{
+  "context": {
+    "run_id": "a4d7ed9c0e72",
+    "started_at": "2026-12-06T16:50:44.981631+00:00",
+    "source_filter": [
+      "myfonts"
+    ],
+    "timeout_seconds": 20
+  },
+  "summary": {
+    "run_id": "a4d7ed9c0e72",
+    "started_at": "2026-12-06T16:50:44.981631+00:00",
+    "finished_at": "2026-12-06T17:45:27.930622Z",
+    "sources": [
+      {
+        "source_id": "myfonts",
+        "status": "success",
+        "total_releases": 926,
+        "new_releases": 213,
+        "duration_seconds": 3229.217,
+        "output_dir": "/home/runner/work/NewType/NewType/data/myfonts/periods/2026-11-23_2026-12-06",
+        "error": null
+      }
+    ]
+  }
+}
