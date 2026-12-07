@@ -1,0 +1,78 @@
+{
+  "context": {
+    "run_id": "c479c195b7b3",
+    "started_at": "2026-12-07T19:01:03.772450+00:00",
+    "source_filter": [],
+    "timeout_seconds": 20
+  },
+  "summary": {
+    "run_id": "c479c195b7b3",
+    "started_at": "2026-12-07T19:01:03.772450+00:00",
+    "finished_at": "2026-12-07T19:23:26.235999Z",
+    "sources": [
+      {
+        "source_id": "myfonts",
+        "status": "success",
+        "total_releases": 16401,
+        "new_releases": 47,
+        "duration_seconds": 1246.719,
+        "output_dir": "/home/runner/work/NewType/NewType/data/myfonts/2026-12-07",
+        "error": null
+      },
+      {
+        "source_id": "type_today",
+        "status": "success",
+        "total_releases": 0,
+        "new_releases": 0,
+        "duration_seconds": 2.322,
+        "output_dir": "/home/runner/work/NewType/NewType/data/type_today/2026-12-07",
+        "error": null
+      },
+      {
+        "source_id": "futurefonts",
+        "status": "success",
+        "total_releases": 0,
+        "new_releases": 0,
+        "duration_seconds": 0.74,
+        "output_dir": "/home/runner/work/NewType/NewType/data/futurefonts/2026-12-07",
+        "error": null
+      },
+      {
+        "source_id": "typenetwork",
+        "status": "success",
+        "total_releases": 0,
+        "new_releases": 0,
+        "duration_seconds": 4.859,
+        "output_dir": "/home/runner/work/NewType/NewType/data/typenetwork/2026-12-07",
+        "error": null
+      },
+      {
+        "source_id": "contemporarytype",
+        "status": "success",
+        "total_releases": 69,
+        "new_releases": 0,
+        "duration_seconds": 1.322,
+        "output_dir": "/home/runner/work/NewType/NewType/data/contemporarytype/2026-12-07",
+        "error": null
+      },
+      {
+        "source_id": "fontstand",
+        "status": "success",
+        "total_releases": 0,
+        "new_releases": 0,
+        "duration_seconds": 24.714,
+        "output_dir": "/home/runner/work/NewType/NewType/data/fontstand/2026-12-07",
+        "error": null
+      },
+      {
+        "source_id": "ilt",
+        "status": "success",
+        "total_releases": 1625,
+        "new_releases": 0,
+        "duration_seconds": 12.937,
+        "output_dir": "/home/runner/work/NewType/NewType/data/ilt/2026-12-07",
+        "error": null
+      }
+    ]
+  }
+}
