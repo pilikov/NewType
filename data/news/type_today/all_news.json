@@ -810,5 +810,19 @@
       "post_date": "2026-12-03"
     },
     "news_id": "2220a08a7d3258eb"
+  },
+  {
+    "source_id": "type_today",
+    "source_name": "type.today",
+    "title": "New typeface: Bol",
+    "url": "https://type.today/en/journal/bol",
+    "published_at": "2026-12-08",
+    "image_url": "https://cdn-gc.type.today/storage/post/1/3/1332/preview_420_preview_image_en-HnjoKniqy2QbhV0Cts9J0Gp7Tfj4NZIZPA.gif",
+    "discovered_at": "2026-12-08T18:28:18.443774+00:00",
+    "raw": {
+      "slug": "bol",
+      "post_date": "2026-12-08"
+    },
+    "news_id": "0468284e002f772c"
   }
 ]

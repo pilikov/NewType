@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T19:21:52.801024+00:00",
+  "generated_at": "2026-12-08T18:26:26.731719+00:00",
   "journal_url": "https://type.today/ru/journal",
   "posts_api_url": "https://type.today/api/v1/posts",
   "processed_posts": {
@@ -4507,6 +4507,11 @@
         "crimp"
       ],
       "updated_at": "2026-07-16T08:44:34.086788+00:00"
+    },
+    "bol": {
+      "font_url": "https://type.today/ru/bol",
+      "journal_post_slugs": [],
+      "updated_at": "2026-12-08T18:26:26.731671+00:00"
     }
   }
 }

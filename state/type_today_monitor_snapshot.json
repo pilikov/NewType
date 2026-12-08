@@ -1,6 +1,13 @@
 {
-  "generated_at": "2026-12-07T19:21:52.821786+00:00",
+  "generated_at": "2026-12-08T18:26:30.684469+00:00",
   "source_id": "type_today",
-  "count": 0,
-  "items": {}
+  "count": 1,
+  "items": {
+    "7a234c5d0f1dbfe8": {
+      "slug": "",
+      "name": "Bol",
+      "source_url": "https://type.today/ru/bol",
+      "fingerprint": "412b1a840d20b5fad4e6b736"
+    }
+  }
 }
