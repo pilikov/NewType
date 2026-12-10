@@ -1,0 +1,37 @@
+[
+  {
+    "source_id": "futurefonts",
+    "source_name": "Future Fonts",
+    "source_url": "https://www.futurefonts.com/olga-umpeleva/heaven-can-wait?v=2.0",
+    "name": "Heaven Can Wait",
+    "styles": [],
+    "authors": [
+      "Olga Umpeleva"
+    ],
+    "scripts": [
+      "cyrillic",
+      "extended-latin"
+    ],
+    "script_status": "ok",
+    "release_date": "2026-11-30",
+    "image_url": "https://incremental-production.s3.amazonaws.com/uploads/foundry/header_image/220/medium_Umpeleva_header_2.jpg",
+    "woff_url": null,
+    "specimen_pdf_url": "https://incremental-production.s3.us-west-2.amazonaws.com/uploads/typeface_version/specimen/11211/Heaven_Can_Wait_2.0_specimen.pdf",
+    "discovered_at": "2026-11-30T19:16:41.566492+00:00",
+    "raw": {
+      "release_identity": "futurefonts-activity:24839",
+      "activity_id": 24839,
+      "activity_key": "typeface_version.new_version",
+      "activity_type": "new_version",
+      "activity_type_label": "New Version",
+      "release_kind": "new_version",
+      "is_new_version": true,
+      "version": "2.0",
+      "trackable_type": "TypefaceVersion",
+      "trackable_id": 11211,
+      "resolved_typeface_id": 402,
+      "typeface_language": "cyrillic,extended-latin"
+    },
+    "release_id": "bdb9716ca9661b4b"
+  }
+]
