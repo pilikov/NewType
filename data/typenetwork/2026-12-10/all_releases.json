@@ -1,0 +1,96 @@
+[
+  {
+    "source_id": "typenetwork",
+    "source_name": "Type Network",
+    "source_url": "https://store.typenetwork.com/foundry/resettypestudio/fonts/rst-resolut-vf",
+    "name": "RST Resolut VF",
+    "styles": [],
+    "authors": [
+      "Reset Type Studio"
+    ],
+    "scripts": [
+      "Latin"
+    ],
+    "script_status": "ok",
+    "release_date": "2026-12-09",
+    "image_url": "https://www.reset-type.com/build/images/seoLogo.png",
+    "woff_url": null,
+    "specimen_pdf_url": null,
+    "discovered_at": "2026-12-10T22:39:31.778642+00:00",
+    "raw": {
+      "release_identity": "typenetwork-family:5773",
+      "family_id": 5773,
+      "family_slug": "rst-resolut-vf",
+      "catalog_url": "/foundry/resettypestudio/fonts/rst-resolut-vf",
+      "released": "2026-12-09T16:39:22.910658Z",
+      "uploaded": "2026-12-09T16:39:22.910664Z",
+      "foundry_ids": [
+        140
+      ],
+      "supported_scripts": [
+        215
+      ],
+      "supported_languages": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "variable": true,
+      "image_enrichment": {
+        "status": "ok",
+        "foundry_name": "Reset Type Studio",
+        "foundry_site_url": "https://www.reset-type.com/",
+        "image_page_url": "https://www.reset-type.com/typeface/Reactor"
+      }
+    },
+    "release_id": "009bd5c26bc4f6b9"
+  },
+  {
+    "source_id": "typenetwork",
+    "source_name": "Type Network",
+    "source_url": "https://store.typenetwork.com/foundry/resettypestudio/fonts/rst-resolut-classic-vf",
+    "name": "RST Resolut Classic VF",
+    "styles": [],
+    "authors": [
+      "Reset Type Studio"
+    ],
+    "scripts": [
+      "Latin"
+    ],
+    "script_status": "ok",
+    "release_date": "2026-12-09",
+    "image_url": "https://www.reset-type.com/build/images/seoLogo.png",
+    "woff_url": null,
+    "specimen_pdf_url": null,
+    "discovered_at": "2026-12-10T22:39:32.253907+00:00",
+    "raw": {
+      "release_identity": "typenetwork-family:5772",
+      "family_id": 5772,
+      "family_slug": "rst-resolut-classic-vf",
+      "catalog_url": "/foundry/resettypestudio/fonts/rst-resolut-classic-vf",
+      "released": "2026-12-09T16:39:22.611019Z",
+      "uploaded": "2026-12-09T16:39:22.611038Z",
+      "foundry_ids": [
+        140
+      ],
+      "supported_scripts": [
+        215
+      ],
+      "supported_languages": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "variable": true,
+      "image_enrichment": {
+        "status": "ok",
+        "foundry_name": "Reset Type Studio",
+        "foundry_site_url": "https://www.reset-type.com/",
+        "image_page_url": "https://www.reset-type.com/typeface/Reactor"
+      }
+    },
+    "release_id": "a1cf541095e7cfed"
+  }
+]

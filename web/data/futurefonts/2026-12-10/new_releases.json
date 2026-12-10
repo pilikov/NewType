@@ -1,0 +1,36 @@
+[
+  {
+    "source_id": "futurefonts",
+    "source_name": "Future Fonts",
+    "source_url": "https://www.futurefonts.com/east-of-rome/umiak?v=1.0",
+    "name": "Umiak",
+    "styles": [],
+    "authors": [
+      "East of Rome"
+    ],
+    "scripts": [
+      "extended-latin"
+    ],
+    "script_status": "ok",
+    "release_date": "2026-12-09",
+    "image_url": "https://incremental-production.s3.amazonaws.com/uploads/foundry/header_image/210/medium_Tekst-overlay-1.jpg",
+    "woff_url": null,
+    "specimen_pdf_url": "https://incremental-production.s3.us-west-2.amazonaws.com/uploads/typeface_version/specimen/11541/Umiak-Spec-1.0.pdf",
+    "discovered_at": "2026-12-10T22:39:21.508825+00:00",
+    "raw": {
+      "release_identity": "futurefonts-activity:25070",
+      "activity_id": 25070,
+      "activity_key": "typeface_version.new_version",
+      "activity_type": "new_version",
+      "activity_type_label": "New Version",
+      "release_kind": "new_version",
+      "is_new_version": true,
+      "version": "1.0",
+      "trackable_type": "TypefaceVersion",
+      "trackable_id": 11541,
+      "resolved_typeface_id": 403,
+      "typeface_language": "extended-latin"
+    },
+    "release_id": "7ddd62796dddcfc3"
+  }
+]
