@@ -1,0 +1,48 @@
+[
+  {
+    "source_id": "typenetwork",
+    "source_name": "Type Network",
+    "source_url": "https://store.typenetwork.com/foundry/radluka/fonts/rl-sachs-text",
+    "name": "RL Sachs Text",
+    "styles": [],
+    "authors": [
+      "radluka"
+    ],
+    "scripts": [
+      "Latin"
+    ],
+    "script_status": "ok",
+    "release_date": "2026-12-11",
+    "image_url": null,
+    "woff_url": null,
+    "specimen_pdf_url": null,
+    "discovered_at": "2026-12-11T23:32:08.325956+00:00",
+    "raw": {
+      "release_identity": "typenetwork-family:5774",
+      "family_id": 5774,
+      "family_slug": "rl-sachs-text",
+      "catalog_url": "/foundry/radluka/fonts/rl-sachs-text",
+      "released": "2026-12-11T03:57:14.203539Z",
+      "uploaded": "2026-12-11T03:57:14.203549Z",
+      "foundry_ids": [
+        138
+      ],
+      "supported_scripts": [
+        215
+      ],
+      "supported_languages": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "variable": false,
+      "image_enrichment": {
+        "status": "promo_not_found",
+        "foundry_name": "radluka",
+        "foundry_site_url": "https://radluka.com/"
+      }
+    },
+    "release_id": "030de51e937fc37b"
+  }
+]

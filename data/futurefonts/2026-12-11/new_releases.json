@@ -1,0 +1,36 @@
+[
+  {
+    "source_id": "futurefonts",
+    "source_name": "Future Fonts",
+    "source_url": "https://www.futurefonts.com/theo-guillard/grenat?v=1.0",
+    "name": "Grenat",
+    "styles": [],
+    "authors": [
+      "Théo Guillard"
+    ],
+    "scripts": [
+      "basic-latin"
+    ],
+    "script_status": "ok",
+    "release_date": "2026-12-11",
+    "image_url": "https://incremental-production.s3.amazonaws.com/uploads/foundry/header_image/109/medium_Plan-de-travail-1.png",
+    "woff_url": null,
+    "specimen_pdf_url": "https://incremental-production.s3.us-west-2.amazonaws.com/uploads/typeface_version/specimen/11310/Grenat1.0_SpecimenA4.pdf",
+    "discovered_at": "2026-12-11T23:31:59.266428+00:00",
+    "raw": {
+      "release_identity": "futurefonts-activity:25103",
+      "activity_id": 25103,
+      "activity_key": "typeface_version.new_version",
+      "activity_type": "new_version",
+      "activity_type_label": "New Version",
+      "release_kind": "new_version",
+      "is_new_version": true,
+      "version": "1.0",
+      "trackable_type": "TypefaceVersion",
+      "trackable_id": 11310,
+      "resolved_typeface_id": 205,
+      "typeface_language": "basic-latin"
+    },
+    "release_id": "e453825baa3e8c1e"
+  }
+]
