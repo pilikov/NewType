@@ -1,0 +1,71 @@
+[
+  {
+    "source_id": "ilt",
+    "source_name": "I Love Typography",
+    "source_url": "https://fonts.ilovetypography.com/fonts/dezcom/dez-headsup",
+    "name": "Dez HeadsUp",
+    "styles": [
+      "Thin",
+      "Light",
+      "Regular",
+      "Medium",
+      "Bold",
+      "Extrabold",
+      "Heavy",
+      "Black"
+    ],
+    "authors": [
+      "Dezcom",
+      "Chris Lozos"
+    ],
+    "scripts": [
+      "Cyrillic",
+      "Latin"
+    ],
+    "script_status": "ok",
+    "release_date": "2026-12-04",
+    "image_url": null,
+    "woff_url": "https://d3qx8f8l5aa3yc.cloudfront.net/webfonts/dezcom/DezHeadsUp-Regular.woff?v=1796421116",
+    "specimen_pdf_url": null,
+    "discovered_at": "2026-12-05T15:46:44.191857+00:00",
+    "raw": {
+      "release_identity": "ilt:1771517",
+      "typesense_id": "1771517",
+      "slug": "dez-headsup",
+      "foundry": "Dezcom",
+      "designer": "Chris Lozos",
+      "description": "Condensed sans with angular counters.  Contains small caps. Eight weights. Best for advertising, headings, technical documents. and packaging. Full Latin and Cyrillic.",
+      "categories": [
+        "Sans serif fonts",
+        "Display & decorative fonts",
+        "Web Fonts"
+      ],
+      "otfeatures": [
+        "Contextual Alternates",
+        "Stylistic Alternates",
+        "Discretionary Ligatures",
+        "Small Capitals",
+        "Small Capitals from Capitals",
+        "Case-sensitive  Forms",
+        "Subscript",
+        "Superscript",
+        "Old-style Figures",
+        "Proportional Figures",
+        "Tabular Figures",
+        "Slashed Zero",
+        "Fractions"
+      ],
+      "cedars": {
+        "cedarsFill": "solid"
+      },
+      "price": 180,
+      "fromPrice": 30,
+      "onPromotion": false,
+      "hasDemoFonts": false,
+      "hasFreeFonts": false,
+      "enabled": false,
+      "api_source": "https://ikgq6me4n0p3u2bvp-1.a1.typesense.net/collections/prod_FONTS/documents/search"
+    },
+    "release_id": "0582e8f46e6c1bb3"
+  }
+]
